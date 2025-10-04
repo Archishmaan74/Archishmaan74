@@ -1,5 +1,5 @@
 <h1 align="center">Hey <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px">, I'm Archishmaan!</h1>
-<h3 align="center">A passionate web developer from India</h3>
+<h3 align="center">A passionate software engineer from India</h3>
 
 
 - 🌱 I’m currently learning **Javascript, React, Java & Springboot**
