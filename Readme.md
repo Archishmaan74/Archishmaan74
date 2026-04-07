@@ -2,7 +2,7 @@
 <h3 align="center">A passionate software engineer from India</h3>
 
 
-- 🌱 I’m currently learning **Javascript, React, Java & Springboot**
+- 🌱 I’m currently learning **Javascript, Typescript, React, Java & Springboot**
 
 - 📫 How to reach me **archishmaan.upa4@gmail.com**
 
