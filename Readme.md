@@ -8,11 +8,7 @@
 <p align="center">
   <a href="https://archishmaan-portfolio.netlify.app/" target="_blank"><strong>🌐 Visit Portfolio</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://drive.google.com/file/d/1CX2rzlbgApBC-zFROcVKWVJpPyk8eFaR/view?usp=sharing" target="_blank"><strong>📄 View Résumé</strong></a>
-</p>
-
-<p align="center">
-  📫 <a href="mailto:archishmaan.upa4@gmail.com">archishmaan.upa4@gmail.com</a>
+  <a href="mailto:archishmaan.upa4@gmail.com"><strong>📫 archishmaan.upa4@gmail.com</strong></a>
 </p>
 
 <h3 align="left">About Me:</h3>
@@ -69,7 +65,7 @@
   <a href="https://jestjs.io/docs/getting-started" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/jest.svg" alt="Jest" width="40" height="40"/></a>
   <a href="https://junit.org/junit5/docs/current/user-guide/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/junit5.svg" alt="JUnit" width="40" height="40"/></a>
   <a href="https://site.mockito.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Mockito" width="40" height="40"/></a>
-  <a href="https://docs.sonarsource.com/sonarqube/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/sonarqube/4E9BCD" alt="SonarQube" width="40" height="40"/></a>
+  <a href="https://docs.sonarsource.com/sonarqube/" target="_blank" rel="noreferrer"><img src="./assets/sonarqube.webp" alt="SonarQube" width="40" height="40"/></a>
 </p>
 
 <p align="left"><b>Cloud, DevOps and Hosting:</b><br>
@@ -96,6 +92,6 @@
 <p align="left"><b>AI Tools:</b><br>
   <a href="https://docs.github.com/en/copilot" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" alt="GitHub Copilot" width="40" height="40"/></a>
   <a href="https://docs.anthropic.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/anthropic/D97757" alt="Claude" width="40" height="40"/></a>
-  <a href="https://platform.openai.com/docs/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/openai/FFFFFF" alt="ChatGPT / OpenAI" width="40" height="40"/></a>
+  <a href="https://platform.openai.com/docs/" target="_blank" rel="noreferrer"><img src="./assets/openai.webp" alt="ChatGPT / OpenAI" width="40" height="40"/></a>
   <a href="https://ai.google.dev/gemini-api/docs" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/googlegemini/8E75FF" alt="Gemini" width="40" height="40"/></a>
 </p>
