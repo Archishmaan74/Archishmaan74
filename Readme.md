@@ -66,15 +66,15 @@
 <p align="left"><b>Testing and Code Quality:</b><br>
   <a href="https://vitest.dev/guide/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/vitest" alt="Vitest" width="40" height="40"/></a>
   <a href="https://testing-library.com/docs/react-testing-library/intro/" target="_blank" rel="noreferrer"><img src="https://testing-library.com/img/octopus-64x64.png" alt="React Testing Library" width="40" height="40"/></a>
-  <a href="https://jestjs.io/docs/getting-started" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-original.svg" alt="Jest" width="40" height="40"/></a>
-  <a href="https://junit.org/junit5/docs/current/user-guide/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" alt="JUnit" width="40" height="40"/></a>
+  <a href="https://jestjs.io/docs/getting-started" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/jest.svg" alt="Jest" width="40" height="40"/></a>
+  <a href="https://junit.org/junit5/docs/current/user-guide/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/junit5.svg" alt="JUnit" width="40" height="40"/></a>
   <a href="https://site.mockito.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Mockito" width="40" height="40"/></a>
-  <a href="https://docs.sonarsource.com/sonarqube/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/sonarqube" alt="SonarQube" width="40" height="40"/></a>
+  <a href="https://docs.sonarsource.com/sonarqube/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/sonarqube.svg" alt="SonarQube" width="40" height="40"/></a>
 </p>
 
 <p align="left"><b>Cloud, DevOps and Hosting:</b><br>
-  <a href="https://docs.aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/amazonaws" alt="AWS" width="40" height="40"/></a>
-  <a href="https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/amazonaws" alt="AWS CodePipeline" width="40" height="40"/></a>
+  <a href="https://docs.aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" height="40"/></a>
+  <a href="https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS CodePipeline" width="40" height="40"/></a>
   <a href="https://docs.docker.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/></a>
   <a href="https://docs.github.com/en/actions" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/githubactions" alt="GitHub Actions and CI/CD" width="40" height="40"/></a>
   <a href="https://render.com/docs" target="_blank" rel="noreferrer"><img src="https://avatars.githubusercontent.com/u/44795641?s=200&v=4" alt="Render" width="40" height="40"/></a>
@@ -94,10 +94,10 @@
 </p>
 
 <p align="left"><b>AI Tools:</b><br>
-  <a href="https://docs.github.com/en/copilot" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/githubcopilot" alt="GitHub Copilot" width="40" height="40"/></a>
-  <a href="https://docs.anthropic.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/anthropic" alt="Claude" width="40" height="40"/></a>
-  <a href="https://platform.openai.com/docs/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/openai" alt="ChatGPT / OpenAI" width="40" height="40"/></a>
-  <a href="https://ai.google.dev/gemini-api/docs" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/googlegemini" alt="Gemini" width="40" height="40"/></a>
+  <a href="https://docs.github.com/en/copilot" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/githubcopilot.svg" alt="GitHub Copilot" width="40" height="40"/></a>
+  <a href="https://docs.anthropic.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/anthropic.svg" alt="Claude" width="40" height="40"/></a>
+  <a href="https://platform.openai.com/docs/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/openai.svg" alt="ChatGPT / OpenAI" width="40" height="40"/></a>
+  <a href="https://ai.google.dev/gemini-api/docs" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/googlegemini.svg" alt="Gemini" width="40" height="40"/></a>
 </p>
 
 <h3 align="left">Featured Projects:</h3>
