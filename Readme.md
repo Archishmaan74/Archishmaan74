@@ -69,12 +69,12 @@
   <a href="https://jestjs.io/docs/getting-started" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/jest.svg" alt="Jest" width="40" height="40"/></a>
   <a href="https://junit.org/junit5/docs/current/user-guide/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/junit5.svg" alt="JUnit" width="40" height="40"/></a>
   <a href="https://site.mockito.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Mockito" width="40" height="40"/></a>
-  <a href="https://docs.sonarsource.com/sonarqube/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/sonarqube.svg" alt="SonarQube" width="40" height="40"/></a>
+  <a href="https://docs.sonarsource.com/sonarqube/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/sonarqube/4E9BCD" alt="SonarQube" width="40" height="40"/></a>
 </p>
 
 <p align="left"><b>Cloud, DevOps and Hosting:</b><br>
   <a href="https://docs.aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" height="40"/></a>
-  <a href="https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS CodePipeline" width="40" height="40"/></a>
+  <a href="https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/CodePipeline-AWS-orange?logo=amazonaws&logoColor=white" alt="AWS CodePipeline" height="40"/></a>
   <a href="https://docs.docker.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/></a>
   <a href="https://docs.github.com/en/actions" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/githubactions" alt="GitHub Actions and CI/CD" width="40" height="40"/></a>
   <a href="https://render.com/docs" target="_blank" rel="noreferrer"><img src="https://avatars.githubusercontent.com/u/44795641?s=200&v=4" alt="Render" width="40" height="40"/></a>
@@ -94,44 +94,8 @@
 </p>
 
 <p align="left"><b>AI Tools:</b><br>
-  <a href="https://docs.github.com/en/copilot" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/githubcopilot.svg" alt="GitHub Copilot" width="40" height="40"/></a>
-  <a href="https://docs.anthropic.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/anthropic.svg" alt="Claude" width="40" height="40"/></a>
-  <a href="https://platform.openai.com/docs/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/openai.svg" alt="ChatGPT / OpenAI" width="40" height="40"/></a>
-  <a href="https://ai.google.dev/gemini-api/docs" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/googlegemini.svg" alt="Gemini" width="40" height="40"/></a>
-</p>
-
-<h3 align="left">Featured Projects:</h3>
-
-<p><b><a href="https://github.com/Archishmaan74/ArchBlog">ArchBlog — Full-Stack Blogging Application</a></b><br>
-A full-stack blogging application built with React, TypeScript, Java, Spring Boot, and PostgreSQL. Includes JWT authentication, REST APIs with Spring Data JPA, Redux Toolkit and RTK Query, and automated frontend and backend testing. Frontend test coverage exceeds 96%.
-</p>
-
-<p><b><a href="https://github.com/Archishmaan74/Habit-Tracker">Habit Tracker</a></b><br>
-A React and TypeScript application for tracking habits and monitoring progress, built with a modern component-based frontend and application state management.
-</p>
-
-<p><b><a href="https://github.com/Archishmaan74/Om-Guest-House-Management-System">Om Guest House Management System</a></b><br>
-A web-based guest house management project focused on organizing guest house operations and management workflows.
-</p>
-
-<p><b><a href="https://github.com/Archishmaan74/MealFull">MealFull</a></b><br>
-A web application project for meal-related workflows and user interactions.
-</p>
-
----
-
-<h3 align="left">GitHub Statistics:</h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Archishmaan74&show_icons=true&theme=transparent&hide_border=true" alt="Archishmaan's GitHub statistics" />
-</p>
-
-<h3 align="left">Most Used Languages:</h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Archishmaan74&layout=compact&langs_count=10&theme=transparent&hide_border=true" alt="Most used programming languages across public repositories" />
-</p>
-
-<p align="center">
-  <sub>Language distribution is calculated from code in public GitHub repositories and may change as repositories are updated.</sub>
+  <a href="https://docs.github.com/en/copilot" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" alt="GitHub Copilot" width="40" height="40"/></a>
+  <a href="https://docs.anthropic.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/anthropic/D97757" alt="Claude" width="40" height="40"/></a>
+  <a href="https://platform.openai.com/docs/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/openai/FFFFFF" alt="ChatGPT / OpenAI" width="40" height="40"/></a>
+  <a href="https://ai.google.dev/gemini-api/docs" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/googlegemini/8E75FF" alt="Gemini" width="40" height="40"/></a>
 </p>
